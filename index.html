@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <title>Document</title>
+    <style>
+        .container{
+            
+            background-image: url(https://depositphotos-blog.s3.eu-west-1.amazonaws.com/uploads/2017/07/Soothing-nature-backgrounds-2.jpg);
+             width: 100%;
+            height: 100vh;
+            
+           
+            
+        }
+    
+   .nav{
+   
+    display: flex;
+    justify-content: space-between;
+    
+   
+   }
+   #one{
+    margin-left: 40px;
+   }
+   #two{
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+    color: white;
+    font-size: 40px;
+   }
+   .parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-right: 40px;
+   }
+   .parent2{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    transition: all 3s;
+   }
+   .parent2:hover{
+    transform: translatey(-55px);
+   }
+   span{
+    color: #ffba00;
+   }
+   #four{
+    font-style: italic;
+    color: white;
+    font-family: "Raleway";
+   }
+   #s{
+    color: white;
+    font-size: 25px;
+    font-family:cursive;
+   }
+   .container1{
+      display: flex;
+      transition: all 1s;
+   }
+   
+   #five{
+        width: 50%;
+        text-align: left;
+   }
+   #k1{
+        color: #ffba00;
+        font-size: 30px;
+        font-family: cursive;
+        padding-left: 100px;
+       }
+       #k2{
+        font-style: italic;
+        font-family:'Montserrat', 'Raleway', 'Helvetica', 'Arial', sans-serif;
+        padding-left: 100px;
+        font-size: 30px;
+        color: #505050;
+       }
+       #k3{
+        color:#505050;
+        text-align: left;
+        padding-left: 100px;
+        font-family:'Times New Roman', Times, serif;
+       }
+   #six{
+    width: 60%;
+     display: flex;
+     justify-content: center;
+      
+   }
+   #img{
+    width: 100%;
+    height: 80vh;
+    
+   }
+   .one{
+    width: 80%;
+    max-width: 700px;
+    margin: 40px auto;
+   }
+   label {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+.tick {
+    color: #f5b329;
+    font-size: 18px;
+}
+.sec{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    gap: 240px;
+}
+ .el1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+   
+    width: 40%;
+ }
+ .el2{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+ }
+ .el3{
+    padding-left: 14%;
+    width: 73%;
+    margin-top: 20px;
+    flex-direction: column;
+ }
+  #input {
+    
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 8px;
+}
+#input1 {
+    
+    width: 200px;
+    display: flex;
+    gap: 30px;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 8px;
+}
+ 
+
+.btn {
+    margin-left: 14%;
+    margin-top: 30px;
+    background-color: #f5b329;
+    border: none;
+    padding: 18px 40px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 40px;
+    cursor: pointer;
+}
+.btn:hover {
+    
+    opacity: 0.9;
+
+}
+.parent3{
+    text-align: center;
+    
+}
+#t1{
+    font-family: cursive;
+    color: #f5b329;
+    font-size: 30px;
+}
+#t2{
+    font-family: 'Montserrat', 'Raleway', 'Helvetica', 'Arial', sans-serif;
+    color: #505050;
+     font-size: 50px;
+    font-style: italic; 
+}
+ .parent4{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+ }
+ #i2{
+    width: 70px;
+ }
+ #i3{
+    font-family: 'Times New Roman', Times, serif;
+    color: #505050;
+    
+ }
+ #i3:hover{
+   color: #ffba00;
+   
+ }
+ #hr{
+   margin-left: 100px;
+   margin-right: 100px;
+ }
+ .parent5{
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("Home_4_img_7.jpg");
+     background-size: cover;
+    background-position: center;
+     width: 100%;
+     height: 100vh;
+     display: flex;
+
+ }
+ .parent6{
+   margin-left: 200px;
+   margin-right: 200px;
+    text-align: center;
+ }
+ #z1{
+   color: #333;
+   font-size: 20px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+ #z2{
+   color: #8d8d8d;
+   font-size: 20px;
+   font-family: "Raleway";
+ }
+ .container2{
+    width: 40%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: right;
+    margin-left: 100px;
+    
+ }
+ #s1{
+    font-size: 20px;
+    color: white;
+    font-family: cursive;
+    text-align: right;
+    margin-left: 60px;
+   
+ }
+ #s1:hover{
+    color: #f5b329;
+ }
+ 
+ #id{
+    width: 40px;
+    height: 40px;
+ }
+ #s2{
+    font-size: 20px;
+    color:#ddd;
+    font-family: cursive;
+    text-align: right;
+    margin-right: 150px;
+ }
+ .containe3{
+    width: 40%;
+ }
+ .container4{
+    width: 40%;
+    margin-left: 100px;
+    text-align: left;
+    
+ }
+ #s3{
+    text-align: left;
+    font-size: 20px;
+    color: #ddd;
+    font-family: cursive;
+    
+    margin-right: 150px;
+ }
+ #s4{
+    font-size: 20px;
+    color:white;
+    font-family: cursive;
+    text-align: left;
+ }
+ #s4:hover{
+    color: #f5b329;
+ }
+ .container5{
+   text-align: center;
+   width: 100%;
+   display: flex;
+   flex-direction: column;
+ }
+ #section1{
+   color: #f5b329;
+   font-family: cursive;
+   font-size: 40px;
+   text-align: center;
+ }
+ #section2{
+      font-family: 'Montserrat', 'Raleway', 'Helvetica', 'Arial', sans-serif;
+    color: #505050;
+     font-size: 50px;
+    font-style: italic; 
+ }
+ #hr{
+   margin-left: 100px;
+   margin-right: 100px;
+ }
+ .container6{
+   
+   display: flex;
+   justify-content: space-around;
+   gap: 40px;
+   margin-left: 100px;
+   margin-right: 100px;
+   color:#8d8d8d;
+   font-family: "raleway";
+   font-size: 20px;
+ }
+ .container7{
+   margin-left: 100px;
+   margin-right: 100px;
+   display: flex;
+   flex-direction:row ;
+   gap: 40px;
+
+ }
+ #img1{
+   width: 400px;
+   height: 400px;
+ }
+ #img1:hover{
+    color: #f5b329;
+ }
+ .container8{
+   background-image: url(//jevelin.shufflehound.com/wp-content/uploads/2016/03/Home_4_img_10.jpg);
+   width: 100%;
+   height: 60vh;
+   text-align: center;
+   padding-top: 100px;
+   display: flex;
+   
+   flex-direction: column;  
+} 
+#sec1{
+   font-size: 40px;
+   color: white;
+   
+}
+#sec2{
+   font-size: 30px;
+   color: white;
+   font-style: italic;
+   
+}
+#button{
+   border-radius: 40px;
+   background-color: #f5b329;
+    width: 200px;
+    border: none;
+    padding: 18px 40px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 40px;
+    cursor: pointer;
+   
+}
+#button:hover{
+   color:#505050;
+   background-color: #ddd;
+}
+#sec3{
+   
+   width: 50%;
+   height: 80%px;
+   padding-top: 50px;
+}
+.container9{
+   display: flex;
+   justify-content: center;
+   
+}
+.container9{
+   display: flex;
+   justify-content: space-evenly;
+  
+}
+ #a1{
+   font-size: 40px;
+   color: #505050;
+   font-family: 'Kalam';
+ }
+ #a2{
+   font-size: 20px;
+   color: #8d8d8d;
+ }
+ .container10{
+   background-color: #505050;
+   background-attachment: fixed;
+   color: #ddd;
+   display: flex;
+   justify-content: space-evenly;
+  
+   gap: 50px
+ }
+ .y{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 30px;
+   margin-right: 120px;
+   
+ }
+ #eleven{
+   width: 60px;
+   height: 70px;
+ }
+ .one{
+   width: 40%;
+   margin-left: 100px;
+ }
+ @media screen and (width<576px){
+   
+   
+   .container{
+      height: 100%;
+      
+   }
+
+    .parent{
+      width: 50%;
+      height: 70vh;
+      margin-right: 0px;
+      gap: 10px;
+      padding-right: 10px;
+    }
+    #one{
+    margin-left: 10px;
+    }
+    #two{
+      padding-left: 101px;
+      padding-top: 10px;
+    }
+    .nav{
+      display: flex;
+      justify-content: space-between;
+    }
+    #q{
+      padding-right: 20px;
+    }
+    .parent2{
+      font-size: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 500px;
+       
+    }
+    #s{
+      font-size: 20px;
+    }
+   .container1{
+      flex-direction: column;
+     
+   }
+   
+   .parent5{
+      background-repeat: repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: 100%;
+      overflow: hidden;
+   }
+   
+   .container2{
+      width: 100vw;
+      margin-left: 10px;
+
+    
+   }
+   #s1{
+      width: 100vw;
+      text-align: left;
+      
+   }
+   .container3{
+      display: flex;
+      justify-content: center;
+   }
+   .container4{
+      width: 100vw;
+      margin-left: 10px;
+      align-items: center;
+   }
+   
+   #s2{
+       text-align: left;
+   }
+   #s4{
+      
+       margin-left: 20px;
+   }
+   #five{
+     width: 100%;
+     
+   }
+   #k1{
+      font-size: 20px;
+   }
+   #k2{
+      font-size: 15px;
+   }
+   #k3{
+       font-size: 20px;
+   }
+   .sec{
+      flex-direction: column;
+      gap: 10px;
+      display: flex;
+      justify-content: left;
+   }
+   .el3{
+      width: 60%;
+      padding-left: 9%;
+      display: flex;
+      justify-content: left;
+   }
+   #six{
+      width: 80%;
+      
+   }
+   #img{
+      width: 100%;
+      height: 400px;
+      
+   }
+   .parent4{
+      display: flex;
+      flex-direction: column;
+     align-items: center;
+   }
+   #z1{
+       font-size: 20px;
+      
+   }
+   
+   .parent6{
+      width: 60vh;
+      text-align: left;
+      margin-left: 0px;
+      
+   }
+   .container7{
+      
+     display: flex;
+     flex-direction: column;
+   }
+   #img1{
+      width: 250px;
+      height: 250px;
+      
+   }
+   .container9{
+      display: flex;
+      flex-direction: column;
+     align-items: center;
+   }
+   .container10{
+      flex-direction: column;
+   }
+   
+   #eleven{
+      width: 40vw;
+      height: 20vh;
+   }
+   .one{
+      width: 70vw;
+      margin-left: 30px;
+      
+   }
+
+   }
+ 
+   </style>
+</head>
+<body>
+  
+      
+<div class="container">
+    <div class="nav">
+        
+         <div id="one">
+            <img src="icons8-search-50.png" alt="" >
+         </div>
+          <div id="two">Jevelin</div>
+          <div class="parent">
+                 <div id="q">
+                   <img src="icons8-cart-50.png" alt="" >
+                </div>
+                <div id="three">
+                    <img src="icons8-menu-50.png" alt="">
+                 </div>
+         </div>
+    </div>
+
+
+    <div class="parent2">
+       <div id="four"><b><span>POLISHED</span> WITH <br> CARE AND PRECISION <br><span id="s"> Lorem ipsum dolor sit amet, consectetur adipiscing elit</span></b></div><br><br>
+       
+    </div>
+    </div> <br><br>
+   
+   <div class="container1">
+      <div id="five"  data-aos="fade-right">
+            
+            <p id="k1">Send Us a Message</p>
+            <p id="k2"><b>SUBMIT YOUR PROJECT <br> HERE AND WE WILL CONTACT YOU</b></p>
+            <p id="k3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque non arcu diam. In porttitor cursus nulla, a interdum ligula eleifend in. Praesent sed suscipit ex.</p>
+          
+            <div class="form-container">
+      <form>
+
+       <div class="one">
+            <section class="sec">
+            <div class="el1">
+                <label>Name <span class="tick">✔</span></label>
+                <input type="text" id="input1">
+            </div>
+
+        <div class="el2">
+                <label>E-mail <span class="tick">✔</span></label>
+                <input type="email" id="input1">
+            </div>
+            </section>
+        </div>
+
+        <div class="el3">
+            <label>Message <span class="tick">✔</span></label>
+            <textarea id="input"></textarea>
+        </div>
+
+        <button class="btn">SEND REQUEST</button>
+    </form>
+</div>
+        </div><br>
+       
+
+        <div id="six" data-aos="fade-left">
+            <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/03/Home_4_mockup_1-1024x862.jpg" alt="" id="img">
+        </div>
+     
+       </div><br><br><br><br><br>
+
+ 
+    <div class="parent3">
+         <p id="t1">Services</p>
+         <p id="t2"><b>TABS WITH ICONS</b></p>
+    </div><br><br><br><br><br><br>
+    
+
+    <div class="parent4">
+          <div>
+            <img src="mobile-notch.png" alt="" id="i2">
+            <p id="i3">RESPONSIVE</p>
+          </div>
+          <div>
+            <img src="paint-roller (1).png" alt="" id="i2">
+            <P id="i3">VISUAL ART</P>
+          </div>
+          <div>
+            <img src="shield-alt.png" alt="" id="i2">
+            <P id="i3">SUPPORT</P>
+          </div>
+          <div>
+            <img src="heart-rate.png" alt="" id="i2">
+            <P id="i3">GROWING</P>
+          </div>
+          <div>
+            <img src="infinity (1).png" alt="" id="i2">
+            <P id="i3">UNLIMITED</P>
+          </div>
+    </div><hr id="hr">
+ 
+     
+    <div class="parent6">
+      <p id="z1">Nunc vel est vel augue mollis gravida. Aenean hendrerit felis a suscipit accumsan. Pellentesque mi metus, condimentum quis maximus eu.</p>
+      <p id="z2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc viverra tempor rhoncus. Integer iaculis augue metus, eget luctus ex tristique sed. Suspendisse egestas lacinia magna et rutrum. Nunc vel est vel augue mollis gravida. Aenean hendrerit felis a suscipit accumsan. Pellentesque mi metus, condimentum quis maximus eu, ornare dapibus elit. Sed sit amet tellus in lacus euismod efficitur.</p>
+   </div><br><br><br><br><br><br>
+ 
+
+  <div class="parent5">
+         <div class="container2" data-aos="fade-right">
+             
+            <p id="s1">Clean Design</p>
+            
+            <p id="s2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vitae tellus neque. In scelerisque a libero aliquam </p>
+            <p id="s1">Fully Responsive</p>
+            <p id="s2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vitae tellus neque. In scelerisque a libero aliquam </p>
+            <p id="s1">Customizable</p>
+            <p id="s2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vitae tellus neque. In scelerisque a libero aliquam </p>
+        </div>
+         <div class="container3" data-aos="flip-left">
+            <img src="img2.png" alt="">
+         </div>
+         <div class="container4" data-aos="fade-left">
+            <p id="s4">Multipurpose</p>
+            <p id="s3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vitae tellus neque. In scelerisque a libero aliquam </p><br>
+             <p id="s4">Light and Fast theme</p>
+             <p id="s3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vitae tellus neque. In scelerisque a libero aliquam </p><br>
+              <p id="s4">One Click Install</p>
+              <p id="s3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vitae tellus neque. In scelerisque a libero aliquam </p>
+        </div>        
+  </div><br><br><br><br><br>
+  
+ 
+    <div class="container5" data-aos="zoom-in">
+               <div id="section1">Our Work</div><br>
+               <div id="section2">IMAGE GALLERY</div>
+    </div><br><br><br><hr id="hr"><br>
+    
+    
+    <div class="container6">
+      <div>Maecenas pretium dignissim varius. Aliquam sed metus accumsan, dapibus ante sed, dapibus tellus. Donec pharetra aliquam facilisis. Vestibulum est odio, vulputate a risus eget, facilisis iaculis sapien. Nullam rutrum nunc et molestie porta. Phasellus pharetra ornare vehicula.</div>
+      <div>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed rhoncus elit a mi finibuacilisis. Nulla sit amet erat tortor. Morbi ultrices tristique nisl in ultrices. Pellentesque tortor elit, condimentum laoreet lorem in, tempor viverra sem. Aliquam erat volutpat.</div>
+   </div><br><br> <br><br>
+
+    
+   <div class="container7">
+      <div data-aos="fade-right">
+         <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/03/Home_4_img_2.jpg" alt="" id="img1">
+      </div>
+      <div data-aos="flip-left" >
+         <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/03/Home_4_img_3.jpg" alt="" id="img1">
+      </div>
+      <div data-aos="fade-left">
+          <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/03/Home_4_img_4.jpg" alt="" id="img1">
+      </div>
+   </div><br><br><br><br><br><br>
+ 
+  
+   <div class="container8" data-aos="zoom-out-down">
+      <div id="sec1">MULTI PURPOSE WORDPRESS THEME <span style="color: #f5b329;">IN YOUR POCKET</span></div><br>
+      <div id="sec2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div><br><br>
+       <div><button id="button">Buy theme</button></div>
+      <div >
+      <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/03/Home_4_mockup_3-1024x673.png" alt="" id="sec3">
+       </div>
+      </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+      <br><br>
+       
+     
+      <div class="container9" data-aos="fade-up"
+     data-aos-anchor-placement="center-bottom">
+         <div id="count">
+            <p id="a1">562</p>
+            <p id="a2">Hours Making</p>
+         </div>
+         <div>
+            <p id="a1">78</p>
+            <p id="a2">Soft Drinks</p>
+         </div>
+         <div>
+            <p id="a1">100</p>
+             <p id="a2">Options</p>
+         </div>
+         <div>
+            <p id="a1">2541</p>
+            <p id="a2">Layers Made</p>
+         </div>
+      </div><br><br><br>
+       
+   
+      <div class="container10">
+         <div class="one">
+            <p style="font-size: 30px;">About Us</p>
+            <p style="font-size: 20px;">Duis semper mauris vitae purus rhoncus suscipit. Nunc dictum dapibus tellus, at viverra risus pharetra id. Nulla facilisi. Ut mollis et augue non gravida. Sed ipsum urna, venenatis ut vehicula nec, ultrices quis sapien.</p>
+         </div>
+         <div class="one">
+            <p style="font-size: 30px;">Contacts</p>
+            <p style="font-size: 20px;">County, Street name - number</p>
+            <p style="font-size: 20px;">032 267 899 442</p>
+            <p style="font-size: 20px;">company@name.com</p>
+            <p style="font-size: 20px;">>Mon.-Fri.: 10-20 Sun.: 12-16</p>
+         </div>
+         <div class="one">
+            <p style="font-size: 30px;">Latest Projects</p>
+            <div class="y">
+            <div>
+               <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/02/Portfolio_2_2-989x1024.jpg" alt="" id="eleven">
+            </div>
+            <div>
+               <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/01/Portfolio_6.jpg" alt="" id="eleven">
+            </div>
+            <div>
+               <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/02/Paperback-Book-Mockup-vol-2-1024x936.jpg" alt="" id="eleven">
+            </div>
+            <div>
+               <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/01/Portfolio_5_1-1024x685.jpg" alt="" id="eleven">
+            </div>
+            <div>
+               <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/01/Portfolio_6.jpg" alt="" id="eleven">
+            </div>
+            <div>
+               <img src="https://jevelin.shufflehound.com/wp-content/uploads/2016/01/photo-1455612810508-8faae6db6455-1024x576.jpg" alt="" id='eleven'>
+            
+            </div>
+         </div>
+         </div>
+      </div>
+      
+      
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+  AOS.init();
+</script>  
+</body>
+</html>
